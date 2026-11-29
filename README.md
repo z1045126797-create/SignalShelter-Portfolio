@@ -20,3 +20,20 @@
 ![庇护所建造](03-shelter-building.png)
 
 ![荒城暴君](04-boss-shockwave.png)
+### 全城地图
+![城市全景俯视图](https://raw.githubusercontent.com/z1045126797-create/SignalShelter-Portfolio/main/screenshots/10-city-overview.png)
+
+### 枪械与近战
+![第一人称手枪](https://raw.githubusercontent.com/z1045126797-create/SignalShelter-Portfolio/main/screenshots/06-firearm-pistol.png)
+
+![突击步枪换弹](https://raw.githubusercontent.com/z1045126797-create/SignalShelter-Portfolio/main/screenshots/07-firearm-rifle.png)
+
+![第一人称撬棍](https://raw.githubusercontent.com/z1045126797-create/SignalShelter-Portfolio/main/screenshots/08-crowbar.png)
+
+### 超市搜刮
+![超市货架上的物资和拾取提示](https://raw.githubusercontent.com/z1045126797-create/SignalShelter-Portfolio/main/screenshots/09a-supermarket-shelf.png)
+
+![超市收银台上的补给](https://raw.githubusercontent.com/z1045126797-create/SignalShelter-Portfolio/main/screenshots/09-supermarket-loot.png)
+
+### 炮塔防守
+![机枪炮塔转向并向感染者开火](https://raw.githubusercontent.com/z1045126797-create/SignalShelter-Portfolio/main/screenshots/11-turret-defense.png)
